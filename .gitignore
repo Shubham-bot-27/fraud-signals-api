@@ -1,0 +1,14 @@
+# Java
+target/
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (future safe)
+node_modules/
